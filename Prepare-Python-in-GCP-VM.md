@@ -46,5 +46,5 @@ pip install pandarallel
 # Install scikit-learn
 
 ```
-pip install -U scikit-learn
+pip install scikit-learn
 ```
