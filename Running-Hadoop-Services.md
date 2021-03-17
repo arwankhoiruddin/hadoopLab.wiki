@@ -36,3 +36,30 @@ Starting resourcemanager
 resourcemanager is running as process 28858.  Stop it first.
 Starting nodemanagers
 ```
+
+# Stop service 
+
+```
+./sbin/stop-all.sh
+```
+
+# Edit core-site.xml
+
+```
+nano ./etc/hadoop/core-site.xml
+```
+
+add these lines
+
+```
+<property>
+        <name>hadoop.tmp.dir</name>
+        <value>/home/your_user_name/hadooptmpdata</value>
+        <description>Where Hadoop will place all of its working files</description>
+    </property>
+    <property>
+        <name>fs.defaultFS</name>
+        <value>hdfs://localhost:9000</value>
+        <description>Where HDFS NameNode can be found on the network</description>
+</property>
+```
