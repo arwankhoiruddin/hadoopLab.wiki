@@ -42,3 +42,9 @@ sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython
 ```
 pip install pandarallel
 ```
+
+# Install scikit-learn
+
+```
+pip install -U scikit-learn
+```
