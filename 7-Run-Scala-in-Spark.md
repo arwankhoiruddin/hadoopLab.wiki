@@ -4,7 +4,8 @@ Scala (scalable language) is a general purpose, concise, high-level programming 
 
 # Why we use Scala?
 
-For Spark, scala is a lot faster. Usually it is 10x faster. In some cases, it is 100x faster than python.
+* For Spark, scala is a lot faster. Usually it is 10x faster. In some cases, it is 100x faster than python.
+* We can do line-by-line execution in spark-shell to plan or debug our code
 
 # Prepare Gutenberg text data
 
