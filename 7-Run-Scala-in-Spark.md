@@ -1,3 +1,11 @@
+# What is Scala?
+
+Scala (scalable language) is a general purpose, concise, high-level programming language combining both functional programming and object oriented programming. 
+
+# Why we use Scala?
+
+For Spark, scala is a lot faster. Usually it is 10x faster. In some cases, it is 100x faster than python.
+
 # Prepare Gutenberg text data
 
 ```
