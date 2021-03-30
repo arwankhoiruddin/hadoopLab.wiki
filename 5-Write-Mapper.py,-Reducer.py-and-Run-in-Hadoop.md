@@ -85,6 +85,12 @@ chmod +x mapper.py
 chmod +x reducer.py
 ```
 
+# Test the code in local
+
+```
+cat pg20417.txt|./mapper.py|sort|./reducer.py
+```
+
 # Run in Hadoop
 
 ```
